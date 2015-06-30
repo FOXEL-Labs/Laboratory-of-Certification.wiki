@@ -8,6 +8,13 @@ procedure for photogrammetric results, geodesic accuracy and also big-data
 management.
 </p>
 
+<p align="justify">
+The <a href="https://github.com/FOXEL-Labs-Certification">laboratory organisation</a>
+gives access to the laboratory research codes and files structured in repositories.
+The <a href="https://github.com/FOXEL-Labs/Laboratory-of-Certification/wiki">wiki</a>
+gives access to the laboratory presentation and publications.
+</p>
+
 ## Laboratory fellows
 
 This section gives a presentation of the laboratory of photogrammetry fellows starting by the laboratory direction : 
