@@ -14,11 +14,38 @@ This section gives a presentation of the laboratory of photogrammetry fellows st
 
 <img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
 <img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/nils-hamel.jpg?raw=true" width="160">
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/alexandre-kraft.jpg?raw=true" width="160">
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" 
+width="32">
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/pierre-moulon.jpg?raw=true" width="160">
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/stephane-flotron.jpg?raw=true" width="160">
 
 <img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
 **Nils Hamel** <br /> 
 <img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
 Laboratory Director
+
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+**Alexandre Kraft** <br /> 
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+Research Fellow
+
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+**Pierre Moulon** <br /> 
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+Research Fellow
+
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+**Alexandre Kraft** <br /> 
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+Research Fellow
+
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+**Stéphane Flotron** <br /> 
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Certification/blob/master/people/space.jpg?raw=true" width="32">
+Research Fellow
 
 ## Publications
 
