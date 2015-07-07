@@ -44,6 +44,16 @@ The trench was opened part by part providing each time a partial view of the und
 Two gaz valves are considered for certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those valves are known precisely using an accurate <i>GPS</i> receiver. The first gaz valve is seen one time in the first digitisation (29/04/2015) and one time in the second digitisation (05/05/2015). The following image gives an illustration of the valve seen in the first digitisation : 
 </p>
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/gaz-valve-1.jpg
+">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/gaz-valve-1.jpg
+?raw=true" width="512"> <br />
+<i>Full resolution image</i>
+</a> <br />
+<i>Image of the first gaz valve considered as certification reference</i>
+</p>
+
 
 ## Conclusion
 
