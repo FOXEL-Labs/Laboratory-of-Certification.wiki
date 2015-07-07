@@ -1,3 +1,5 @@
+    This research letter is currently in edition. Wait the official publication
+
 #### Geodetic certification LC-GC070715/SIG
 
 <br />
@@ -22,7 +24,7 @@ It follows that having the accurate <i>GPS</i> measure, expressed in the Swiss R
 ## Conclusion
 
 <p align="right">
-<i>July 7, 2015</i>
+<i>Not published</i>
 </p>
 
 #### Acknowledgement
