@@ -12,11 +12,11 @@ Laboratory of Certification
 ## Introduction
 
 <p align="justify">
-This certification letters takes advantage of the digitisation of a tench site in Geneva city managed by the <a href="http://www.sig-ge.ch/">SIG</a> in particular for gaz pipe and junction revision. In this context, the SIG proceed to accurate GPS measure of the gaz junction that have been captured during the digitisation process.
+This certification letters takes advantage of the digitisation of a tench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> in particular for gaz pipe and junction revision. In this context, the <i>SIG</i> proceed to accurate <i>GPS</i> measure of the gaz junction that have been captured during the digitisation process.
 </p>
 
 <p align="justify">
-It follows that having the accurate GPS measure, expressed in the Swiss Reference System CH1903+ that are <i>MN95</i> [1] for planimetry and NF02 for altimetry.
+It follows that having the accurate <i>GPS</i> measure, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry.
 </p>
 
 ## Conclusion
