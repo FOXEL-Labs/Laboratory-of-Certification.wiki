@@ -1,4 +1,4 @@
-#### Geodetic certification LG-GC070715/SIG
+#### Geodetic certification LC-GC070715/SIG
 
 <br />
 
