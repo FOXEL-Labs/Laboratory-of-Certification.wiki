@@ -20,6 +20,21 @@ This certification letters takes advantage of the digitisation of a tench site i
 It follows that having the accurate <i>GPS</i> measures of the gaz junctions, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry, allows us to perform a certification of the quality of our geodetic alignment of FOXEL photogrammetric results.
 </p>
 
+## Digitisation environment
+
+<p align="justify">
+The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of apartment buildings that makes <i>GPS</i> signal acquisition difficult, providing approximate position measures with the <i>LS20031</i> device mounted on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera. Moreover, the trench was opened step by step, providing partial view of the underground piping. The following image gives an illustration of the size : 
+</p>
+
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/site-environment.jpg">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/site-environment.jpg?raw=true" width="512"> <br />
+<i>Full resolution image</i>
+</a> <br />
+<i>Illustration of the trench site environment taken during the second digitisation</i>
+</p>
+
 ## Conclusion
 
 <p align="right">
