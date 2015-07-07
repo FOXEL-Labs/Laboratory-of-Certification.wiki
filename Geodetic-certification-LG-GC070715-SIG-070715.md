@@ -12,7 +12,7 @@ Laboratory of Certification
 ## Introduction
 
 <p align="justify">
-This certification letters takes advantage of the digitisation of a tench site in Geneva city managed by the [SIG](http://www.sig-ge.ch/) in particular for gaz pipe and junction revision. In this context, the SIG proceed to accurate GPS measure of the gaz junction that have been captured during the digitisation process.
+This certification letters takes advantage of the digitisation of a tench site in Geneva city managed by the <a href="http://www.sig-ge.ch/">SIG</a> in particular for gaz pipe and junction revision. In this context, the SIG proceed to accurate GPS measure of the gaz junction that have been captured during the digitisation process.
 </p>
 
 <p align="justify">
