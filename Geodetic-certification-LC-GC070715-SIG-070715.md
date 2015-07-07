@@ -35,7 +35,7 @@ The trench site is located at the <i>Rue Viollier</i> in Geneva city between two
 </p>
 
 <p align="justify">
-The trench was opened part by part providing each time a partial view of the underground pipes.
+The trench was opened part by part providing each time a partial view of the underground pipes. As a results, four digitisation have been performed to cover the largest view of the underground structures.
 </p>
 
 ## Conclusion
