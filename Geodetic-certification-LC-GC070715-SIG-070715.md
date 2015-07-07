@@ -6,7 +6,6 @@
 
 <b>Nils Hamel</b> <br />
 Research Center Deputy Director <br />
-<b>FOXEL Labs</b> <br />
 Laboratory of Certification
 
 <br />
