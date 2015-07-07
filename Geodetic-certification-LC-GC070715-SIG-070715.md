@@ -46,8 +46,7 @@ Two gaz valves are considered for certification. Thanks to the <i>SIG</i>, the <
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/gaz-valve-1.jpg">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/gaz-valve-1.jpg
-?raw="true" width="256"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/gaz-valve-1.jpg?raw="true" width="256"> <br />
 <i>Full resolution image</i>
 </a> <br />
 <i>Image of the first gaz valve considered as certification reference</i>
