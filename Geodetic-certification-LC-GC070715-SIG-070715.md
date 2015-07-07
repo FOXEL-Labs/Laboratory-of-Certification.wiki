@@ -38,6 +38,8 @@ The trench site is located at the <i>Rue Viollier</i> in Geneva city between two
 ## Conclusion
 
 <p align="right">
+<i><b>FOXEL Laboratories</b></i> <br />
+<i>Research Letter</i> <br />
 <i>Not published</i>
 </p>
 
