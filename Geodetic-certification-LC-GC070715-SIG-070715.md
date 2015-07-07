@@ -18,7 +18,7 @@ This certification letters takes advantage of the digitisation of a tench site i
 </p>
 
 <p align="justify">
-It follows that having the accurate <i>GPS</i> measure, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry.
+It follows that having the accurate <i>GPS</i> measures of the gaz junctions, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry, allows us to perform a certification of the quality of our geodetic alignment of FOXEL photogrammetric results.
 </p>
 
 ## Conclusion
