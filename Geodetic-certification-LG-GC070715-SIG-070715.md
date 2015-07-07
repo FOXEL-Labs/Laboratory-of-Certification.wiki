@@ -9,3 +9,17 @@ Laboratory of Certification
 <br />
 
 ## Introduction
+
+## Conclusion
+
+<p align="right">
+<i>July 7, 2015</i>
+</p>
+
+#### Acknowledgement
+
+#### Acknowledgement to reviewers
+
+#### References
+
+[1]
