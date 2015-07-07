@@ -35,8 +35,15 @@ The trench site is located at the <i>Rue Viollier</i> in Geneva city between two
 </p>
 
 <p align="justify">
-The trench was opened part by part providing each time a partial view of the underground pipes. As a results, four digitisation have been performed to cover the largest view of the underground structures.
+The trench was opened part by part providing each time a partial view of the underground pipes. As a results, four digitisations have been performed to cover the largest view of the underground structures.
 </p>
+
+## Certification reference
+
+<p align="justify">
+Two gaz valves are considered for certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those valves are known precisely using an accurate <i>GPS</i> receiver. The first gaz valve is seen one time in the first digitisation (29/04/2015) and one time in the second digitisation (05/05/2015). The following image gives an illustration of the valve seen in the first digitisation : 
+</p>
+
 
 ## Conclusion
 
