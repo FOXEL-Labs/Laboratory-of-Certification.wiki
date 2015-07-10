@@ -38,7 +38,7 @@ The trench was opened part by part providing each time a partial view of the und
 ## Certification references
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The two first objects are seen
+Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver.
 </p>
 
 <p align="justify">
