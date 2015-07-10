@@ -38,7 +38,7 @@ The trench was opened part by part providing each time a partial view of the und
 ## Certification references
 
 <p align="justify">
-Two gaz valves are considered for certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those valves are known precisely using an accurate <i>GPS</i> receiver. The first gaz valve is seen one time in the first digitisation (29/04/2015) and one time in the second digitisation (05/05/2015). The following image gives an illustration of the valve seen in the first digitisation : 
+Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The two first objects are seen
 </p>
 
 <p align="justify">
