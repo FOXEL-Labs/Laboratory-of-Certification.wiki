@@ -23,7 +23,7 @@ It follows that having the accurate <i>GPS</i> measures of the network objets, e
 ## Digitisation environment
 
 <p align="justify">
-The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of apartment buildings that makes <i>GPS</i> signal acquisition difficult providing approximate positions with the <i>GPS</i> receiver mounted on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera device. The following image gives an illustration of the trench site during the second digitisation : 
+The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of apartment buildings that makes <i>GPS</i> signal acquisition difficult providing approximate positions with the <i>GPS</i> receiver mounted on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera device used to perform the digitisations. The following image gives an illustration of the trench site during the second digitisation : 
 </p>
 
 <p align="center">
