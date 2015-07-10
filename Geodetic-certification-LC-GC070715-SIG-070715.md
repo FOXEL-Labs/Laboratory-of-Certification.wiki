@@ -13,7 +13,7 @@ Laboratory of Certification
 ## Introduction
 
 <p align="justify">
-This certification letters takes advantage of the digitisation of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of gaz pipe and purge valves. In this context, the <i>SIG</i> proceed to accurate <i>GPS</i> measure of the valve that have been captured during the digitisation processes.
+This certification letters takes advantage of the digitisation of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of the underground pipe network. In this context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitisation processes conducted by FOXEL.
 </p>
 
 <p align="justify">
