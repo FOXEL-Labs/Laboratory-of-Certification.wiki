@@ -46,7 +46,7 @@ The image below gives an illustration of the second considered gas valve extract
 </p>
 
 <p align="justify">
-For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any point is published in this study. Only absolute error are given through this letter.
+For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any point is published in this study. Only absolute errors are given through this letter.
 </p>
 
 ## Conclusion
