@@ -38,7 +38,7 @@ The trench was opened part by part providing each time a partial view of the und
 ## Certification references
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The following image gives a view of the two first network objects considered in this study and that are seen on each considered point clouds.
+Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The following images give a view of the four network objects considered in this study and associated with accurate <i>GPS</i> measures : 
 </p>
 
 <p align="center">
@@ -46,10 +46,6 @@ Four network objects are considered for this certification. Thanks to the <i>SIG
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet3.jpg?raw="true" width="192"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet4.jpg?raw="true" width="192"> <br />
 <i>Illustration the four considered network object, from left to right</i>
-</p>
-
-<p align="justify">
-The image below gives an illustration of the second considered gas valve extracted from the second site digitisation.
 </p>
 
 <p align="justify">
