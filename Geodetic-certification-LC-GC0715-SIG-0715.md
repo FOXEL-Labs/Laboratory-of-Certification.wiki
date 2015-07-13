@@ -42,9 +42,9 @@ Four network objects are considered for this certification. Thanks to the <i>SIG
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet1-2.jpg?raw="true" width="256"> &nbsp;
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet3.jpg?raw="true" width="256"> &nbsp;
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet4.jpg?raw="true" width="256"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet1-2.jpg?raw="true" width="128"> &nbsp;
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet3.jpg?raw="true" width="128"> &nbsp;
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet4.jpg?raw="true" width="128"> <br />
 <i>Illustration the four considered network object, from left to right</i>
 </p>
 
