@@ -99,6 +99,10 @@ This last object was not visible during the first campaign. Finally, the followi
 <i>Absolute errors of the fourth network object position</i>
 </p>
 
+<p align="center">
+As a summary, one can conclude that four provided position are clearly in the expected precision range, two are nearly there and three are out of the expected precision range the worst absolute error being of 16cm.
+</p>
+
 ## Conclusion
 
 <p align="right">
