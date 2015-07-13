@@ -27,7 +27,7 @@ The trench site is located at the <i>Rue Viollier</i> in Geneva city between two
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/site-environment.jpg?raw="true" width="512"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/site-environment.jpg?raw="true" width="600"> <br />
 <i>Illustration of the trench site environment taken during the second digitisation</i>
 </p>
 
