@@ -43,7 +43,7 @@ For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any poin
 ## Certification references
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The following image gives a view of the first and second network objects provided with accurate <i>GPS</i> measure : 
+Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> [1] coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. Those objects are then considered as the reference from which absolute errors are derived. The following image gives a view of the first and second network objects provided with accurate <i>GPS</i> measure : 
 </p>
 
 <p align="center"> <br />
