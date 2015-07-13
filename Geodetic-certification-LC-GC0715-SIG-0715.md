@@ -43,14 +43,30 @@ For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any poin
 ## Certification references
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The following images give a view of the four network objects considered in this study and associated with accurate <i>GPS</i> measures : 
+Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The following image gives a view of the first and second network objects provided with accurate <i>GPS</i> measure : 
 </p>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet1-2.jpg?raw="true" width="192"> &nbsp;
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet3.jpg?raw="true" width="192"> &nbsp;
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet4.jpg?raw="true" width="192"> <br />
-<i>Illustration the four considered network object, from left to right</i>
+<p align="center"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet1-2.jpg?raw="true" width="256"> <br />
+<i>Illustration the first (left) and second (right) considered network object</i> <br /> <br />
+</p>
+
+<p align="justify">
+Those two first objects were visible during the three digitisation campaigns. The following images gives an view of the third considered network object : 
+</p>
+
+<p align="center"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet3.jpg?raw="true" width="256"> <br />
+<i>Illustration the third considered network object</i> <br /> <br />
+</p>
+
+<p align="justify">
+This third network object was visible from the second and third digitisation campaigns. Finally, the following image gives a view of the last considered network objects only visible during the last digitisation campaign : 
+</p>
+
+<p align="center"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/measure-objet4.jpg?raw="true" width="256"> <br />
+<i>Illustration the fourth considered network object</i> <br /> <br />
 </p>
 
 <p align="justify">
