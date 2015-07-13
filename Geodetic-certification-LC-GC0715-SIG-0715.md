@@ -79,41 +79,41 @@ The network objects being wide in size, according to the expected precision of 1
 As mentioned, the expected precision of the network objects position provided by the point clouds has to be of 10cm at most on earth. The references position provided by the <i>SIG</i> are considered to compute the absolute error that is represented on the following plots for each objects and each point clouds from which they are visible. Starting with the first network object, the following graphics gives the absolute errors according to the reference for the three first digitisation campaigns :  
 </p>
 
-<p align="center">
+<p align="center"> <br />
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p1.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p2.png?raw="true" width="256"> &nbsp; <br /> <br />
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p3.png?raw="true" width="256"> <br />
-<i>Absolute errors of the first network object position</i>
+<i>Absolute errors of the first network object position</i> <br /> <br />
 </p>
 
 <p align="justify">
 The green circle on each plot gives the position tolerance according the the considered reference. The red circle doubles the tolerance around the reference point. The green and red lines draw the projection on the axis of the tolerance according to the reference for 10cm and 20cm accuracy values, respectively. The following plots gives the absolute errors for the second network object seen in the three first digitisation campaigns : 
 </p>
 
-<p align="center">
+<p align="center"> <br />
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo2p1.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo2p2.png?raw="true" width="256"> &nbsp; <br /> <br />
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo2p3.png?raw="true" width="256"> <br />
-<i>Absolute errors of the second network object position</i>
+<i>Absolute errors of the second network object position</i> <br /> <br />
 </p>
 
 <p align="justify">
 Considering the third network object, the following two graphics gives the absolute error of its position according to the reference for the second and the third digitisation campaigns : 
 </p>
 
-<p align="center">
+<p align="center"> <br />
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo3p2.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo3p3.png?raw="true" width="256"> <br />
-<i>Absolute errors of the third network object position</i>
+<i>Absolute errors of the third network object position</i> <br /> <br />
 </p>
 
 <p align="justify">
 This last object was not visible during the first campaign. Finally, the following graphic gives the absolute error on position of the fourth selected network object, only correctly captured during the third digitisation : 
 </p>
 
-<p align="center">
+<p align="center"> <br />
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo4p3.png?raw="true" width="256"> <br />
-<i>Absolute errors of the fourth network object position</i>
+<i>Absolute errors of the fourth network object position</i> <br /> <br />
 </p>
 
 <p align="justify">
