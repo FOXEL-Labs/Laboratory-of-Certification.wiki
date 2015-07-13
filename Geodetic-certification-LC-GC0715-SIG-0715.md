@@ -63,7 +63,7 @@ As mentioned, the expected precision of the network objects position provided by
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p1.png?raw="true" width="512"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p1.png?raw="true" width="256"> <br />
 <i>Absolute error of the first object position extracted from the first campaign</i>
 </p>
 
