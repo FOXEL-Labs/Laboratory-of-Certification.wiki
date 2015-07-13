@@ -1,6 +1,6 @@
     This research letter is currently in edition. Wait the official publication
 
-#### Geodetic certification LC-GC070715/SIG
+#### Geodetic certification LC-GC0715/SIG
 
 <br />
 
