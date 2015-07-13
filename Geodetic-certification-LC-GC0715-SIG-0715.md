@@ -35,6 +35,10 @@ The trench site is located at the <i>Rue Viollier</i> in Geneva city between two
 The trench was opened part by part providing each time a partial view of the underground pipe network. Moreover, as soon as a portion of the trench is opened, the opposite part is filled back. As a results, four digitisations have been performed to cover the largest view of the underground structures.
 </p>
 
+<p align="justify">
+For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any point is published in this study. Only absolute errors are given through this letter.
+</p>
+
 ## Certification references
 
 <p align="justify">
@@ -52,9 +56,9 @@ Four network objects are considered for this certification. Thanks to the <i>SIG
 The network objects being wide in size, according to the expected precision of 10cm on earth for their planimetric position, a strategy is considered to define the coordinates of the position of the objects that fit as much as possible the ideal concept of an object central point. To achieve this, objects are cropped in the point cloud using an orthographic projection from above in order to get their contour. On this basis, a central point is deduced from the extracted contour. This central point is the considered as the position of the object in the point cloud.
 </p>
 
-<p align="justify">
-For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any point is published in this study. Only absolute errors are given through this letter.
-</p>
+## Certification results
+
+
 
 ## Conclusion
 
