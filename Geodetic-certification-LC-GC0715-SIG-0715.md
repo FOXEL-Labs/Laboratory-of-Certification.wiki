@@ -23,11 +23,11 @@ In this context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of diffe
 ## Digitisation environment
 
 <p align="justify">
-The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of apartment buildings that makes <i>GPS</i> signal acquisition difficult providing approximate positions with the <i>GPS</i> receiver mounted on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera device used to perform the digitisations. The following image gives an illustration of the trench site during the second digitisation : 
+The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of apartment buildings that makes <i>GPS</i> signal acquisition difficult and providing approximate positions with the <i>GPS</i> receiver mounted on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera device used to perform the digitisations. The following image gives an illustration of the trench site during the second digitisation : 
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/site-environment.jpg?raw="true" width="512"> <br />
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/site-environment.jpg?raw="true" width="512"> <br />
 <i>Illustration of the trench site environment taken during the second digitisation</i>
 </p>
 
