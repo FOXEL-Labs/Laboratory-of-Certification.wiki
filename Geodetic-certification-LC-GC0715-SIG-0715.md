@@ -66,7 +66,7 @@ As mentioned, the expected precision of the network objects position provided by
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p1.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p2.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p3.png?raw="true" width="256"> <br />
-<i>Absolute error of the first network object position</i>
+<i>Absolute errors of the first network object position</i>
 </p>
 
 <p align="justify">
@@ -77,7 +77,17 @@ The green circle on each plot gives the position tolerance according the the con
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo2p1.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo2p2.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo2p3.png?raw="true" width="256"> <br />
-<i>Absolute error of the second network object position</i>
+<i>Absolute errors of the second network object position</i>
+</p>
+
+<p align="justify">
+Considering the third network object, the following two graphics gives the absolute error of its position according to the reference for the second and the third digitisation campaigns : 
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo3p1.png?raw="true" width="256"> &nbsp;
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo3p3.png?raw="true" width="256"> <br />
+<i>Absolute errors of the third network object position</i>
 </p>
 
 ## Conclusion
