@@ -38,8 +38,10 @@ The trench was opened part by part providing each time a partial view of the und
 ## Certification references
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver.
+Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. The following image gives a view of the two first network objects considered in this study and that are seen on each considered point clouds.
 </p>
+
+
 
 <p align="justify">
 The image below gives an illustration of the second considered gas valve extracted from the second site digitisation.
