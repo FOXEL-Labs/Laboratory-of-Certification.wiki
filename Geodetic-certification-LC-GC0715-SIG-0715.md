@@ -13,11 +13,11 @@ Laboratory of Certification
 ## Introduction
 
 <p align="justify">
-This certification letters takes advantage of the digitisation of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of the underground pipe network. In this context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitisation processes conducted by FOXEL. This digitisation was performed in the frame of an exploratory project in order to demonstrate the ability of FOXEL photogrammetric solutions to provide accurate measure and position of the trench site.
+This certification letters takes advantage of the digitisation of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of the underground pipe network. This digitisation conducted by FOXEL was performed in the frame of an exploratory project with the <i>SIG</i> in order to demonstrate the ability of FOXEL photogrammetric solutions to provide accurate measures and positions of the trench site.
 </p>
 
 <p align="justify">
-It follows that having the accurate <i>GPS</i> measures of the network objets, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry, allows us to perform a certification of the quality of our geodetic alignment of FOXEL photogrammetric results. To achieve this certification, four network objects are considered and their position in the photogrammetric results are compared with their accurately measured position provided by the <i>SIG</i>.
+In this context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitisation processes. It follows that the <i>GPS</i> measures, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry, allows us to perform a certification of the quality of our geodetic alignment of FOXEL photogrammetric results. To achieve this certification, four network objects are considered and their position in the photogrammetric results are compared with their accurately measured position provided by the <i>SIG</i>.
 </p>
 
 ## Digitisation environment
