@@ -58,7 +58,14 @@ The network objects being wide in size, according to the expected precision of 1
 
 ## Certification results
 
+<p align="justify">
+As mentioned, the expected precision of the network objects position provided by the point clouds has to be of 10cm at most on earth. The references position provided by the <i>SIG</i> are considered to compute the absolute error that is represented on the following plots for each objects and each point clouds from which they are visible. Starting the the first point cloud, associated with the first digitisation campaign, the following absolute error are obtained :  
+</p>
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo1p1.png?raw="true" width="512"> <br />
+<i>Absolute error of the first object position extracted from the first campaign</i>
+</p>
 
 ## Conclusion
 
