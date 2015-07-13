@@ -90,6 +90,15 @@ Considering the third network object, the following two graphics gives the absol
 <i>Absolute errors of the third network object position</i>
 </p>
 
+<p align="justify">
+This last object was not visible during the first campaign. Finally, the following graphic gives the absolute error on position of the fourth selected network object, only correctly captured during the third digitisation : 
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo4p3.png?raw="true" width="256"> <br />
+<i>Absolute errors of the fourth network object position</i>
+</p>
+
 ## Conclusion
 
 <p align="right">
