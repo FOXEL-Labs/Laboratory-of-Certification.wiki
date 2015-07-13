@@ -49,6 +49,10 @@ Four network objects are considered for this certification. Thanks to the <i>SIG
 </p>
 
 <p align="justify">
+The network objects being wide in size, according to the expected precision of 10cm on earth for their planimetric position, a strategy is considered to define the coordinates of the position of the objects that fit as much as possible the ideal concept of an object central point. To achieve this, objects are cropped in the point cloud using an orthographic projection from above in order to get their contour. On this basis, a central point is deduced from the extracted contour. This central point is the considered as the position of the object in the point cloud.
+</p>
+
+<p align="justify">
 For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any point is published in this study. Only absolute errors are given through this letter.
 </p>
 
