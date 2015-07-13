@@ -85,7 +85,7 @@ Considering the third network object, the following two graphics gives the absol
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo3p1.png?raw="true" width="256"> &nbsp;
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo3p2.png?raw="true" width="256"> &nbsp;
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/eo3p3.png?raw="true" width="256"> <br />
 <i>Absolute errors of the third network object position</i>
 </p>
