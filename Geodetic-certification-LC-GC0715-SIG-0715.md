@@ -123,19 +123,19 @@ The results of those digitisation campaign in terms of accuracy are satisfying i
 </p>
 
 <p align="justify">
-The major source of those statistical deviations are the way objects are interpreted in the points clouds and the way their position is defined and the sampled reference for geodetic alignment of the point clouds. Starting with the interpretation of the objects and assuming accurate <i>GPS</i> measure have been performed near the geometric center, the way we define the position of the network objects in the points clouds is strict but realistic. A way of getting better results would have consist in taking the shortest distance between the reference and the first point of each selected object.
+The major source of those statistical deviations are the way objects are interpreted in the points clouds, that is the way their position is defined, and the sampled references for geodetic alignment of the points clouds. Starting with the interpretation of the objects and assuming accurate <i>GPS</i> measures have been performed near the geometric center of the objects, the way we define the position of the network objects in the points clouds is strict but realistic. A way of getting better results would have consisted in taking the shortest distance between the reference and the first point of each selected object.
 </p>
 
 <p align="justify">
-The second major source of error is in the quality of the sampling of the reference point used to perform geodetic alignment of the points clouds on earth. To achieve accurate alignments, a large amount of points have to be considered in order to dilute the errors on the reference and in the sampling of their representation in the points clouds. It follows that considering large amount of points require large points clouds. In our study, the points clouds were reduced to a single street which limited the available number of points for geodetic alignment. This can be simply solved by increasing to data processing capacity in order to produce larger points clouds.
+The second major source of error is in the quality of the sampling of the reference point used to perform geodetic alignment of the points clouds on earth. To achieve accurate alignments, a large amount of points have to be considered in order to dilute the errors on the reference and in the sampling of their representation in the points clouds. It follows that considering large amount of points require large points clouds. In our study, the points clouds were reduced to a single street which limits the available number of points for geodetic alignment. This can be simply solved by increasing to data processing capacity in order to produce larger points clouds giving access to a larger amount of reference points.
 </p>
 
 <p align="justify">
-An other way of solving the reference point availability for geodetic alignment would be to dispose of an accurate <i>GPS</i> receiver which would allow to set our own geodetic reference point. Moreover, this would also allow to choose, in a certain way, the location of those reference points, increasing the quality of the alignment results.
+An other way of solving the reference point availability for geodetic alignment would be to have an accurate <i>GPS</i> receiver which would allow to set our own geodetic reference points. Moreover, this would also allow to choose, in a certain way, the location of those reference points, increasing the quality of the alignment results.
 </p>
 
 <p align="justify">
-As a conclusion, digitising a trench site using calibrated photogrammetric solutions to capture and rebuild in three dimension the underground pipe network is, to our knowledge, a world premiere and was a great source of learning. Moreover, this study clearly shows that FOXEL is able to provides accurate measure of the environment is this has been shown in a complicated demonstration.
+As a conclusion, digitising a trench site using calibrated photogrammetric solutions to capture and rebuild in three dimension the underground pipe network is, to our knowledge, a world premiere and was a great source of learning. Moreover, this study clearly shows that FOXEL is able to provides accurate measures of the environment and in the context of the complicated context of a trench site.
 </p>
 
 <p align="right">
