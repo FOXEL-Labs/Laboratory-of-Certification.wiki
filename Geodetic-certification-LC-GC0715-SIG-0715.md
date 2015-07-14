@@ -13,11 +13,11 @@ Laboratory of Certification
 ## Introduction
 
 <p align="justify">
-This certification letters takes advantage of the digitisation of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of the underground pipe network. This digitisation conducted by FOXEL was performed in the frame of an exploratory project with the <i>SIG</i> in order to demonstrate the ability of FOXEL photogrammetric solutions to provide accurate measures and positions of the trench site.
+This certification letters takes advantage of the digitisation of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of the underground pipe network. This digitisation conducted by FOXEL was performed in the frame of an exploratory project with the <i>SIG</i> in order to demonstrate the ability of FOXEL photogrammetric solutions to provide accurate measures of the trench site.
 </p>
 
 <p align="justify">
-In this context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitisation processes. It follows that the <i>GPS</i> measures, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry, allows us to perform a certification of the quality of our geodetic alignment of FOXEL photogrammetric results. To achieve this certification, four network objects are considered and their position in the photogrammetric results are compared with their accurately measured position provided by the <i>SIG</i>.
+In such context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitisation processes. It follows that the <i>GPS</i> measures, expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry, allows us to perform a certification of the quality of the geodetic alignment of FOXEL photogrammetric results. To achieve this certification, four network objects are considered and their position in the photogrammetric results are compared with their accurately measured position provided by the <i>SIG</i>.
 </p>
 
 ## Digitisation environment
@@ -33,7 +33,7 @@ The trench site is located at the <i>Rue Viollier</i> in Geneva city between two
 </p>
 
 <p align="justify">
-The trench was opened part by part providing each time a partial view of the underground pipe network. Moreover, as soon as a portion of the trench is opened, the opposite part is filled back. As a results, four digitisations have been performed to cover the largest view of the underground structures.
+The trench was opened part by part providing each time a partial view of the underground pipe network. Moreover, as soon as a portion of the trench is opened, the opposite part is filled back. As a results, three digitisations have been performed to cover the largest view of the underground structures.
 </p>
 
 <p align="justify">
@@ -43,7 +43,7 @@ For obvious reasons, neither <i>SIG</i> or <i>FOXEL</i> georeference of any poin
 ## Certification references
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> [1] coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. Those objects are then considered as the reference from which absolute errors are derived. The following image gives a view of the first and second network objects provided with accurate <i>GPS</i> measure : 
+Four network objects are considered for this certification. Thanks to the <i>SIG</i>, the <i>MN95</i> [1] coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. Those objects are then considered as the reference from which absolute errors are derived. The following image gives a view of the first and second selected network objects : 
 </p>
 
 <p align="center"> <br />
