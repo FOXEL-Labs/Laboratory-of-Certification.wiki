@@ -122,6 +122,12 @@ As a summary, one can conclude that four provided position are clearly in the ex
 
 ## Conclusion
 
+<p align="justify">
+The results of those digitisation campaign in terms of accuracy are satisfying in the way all the positions extracted from the point cloud are reasonably close to the accurate position. There is some statistical deviation to the reference but no major deviation or bias are observed on our results.
+</p>
+
+
+
 <p align="right">
 <i><b>FOXEL Laboratories</b></i> <br />
 <i>Research Letter</i> <br />
