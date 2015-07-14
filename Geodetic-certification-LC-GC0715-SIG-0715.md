@@ -4,7 +4,7 @@
 
 <br />
 
-<b>Nils Hamel</b> <br />
+<b>N. Hamel</b> <br />
 Research Center Deputy Director <br />
 Laboratory of Certification
 
@@ -156,4 +156,4 @@ As a conclusion, digitising a trench site using calibrated photogrammetric solut
 
 [1] Office fédéral de topographie, _De nouvelles coordonnées pour la Suisse, Le cadre de référence MN95_, Wabern, 1<sup>ère</sup> édition, novembre 2006
 
-[2] N. Hamel, _<a href="https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/wiki/rigid-transformation-estimation-031115">Rigid transformation estimation for FOXEL photogrammetric results certification</a>_
+[2] N. Hamel, _<a href="https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/wiki/rigid-transformation-estimation-031115">Rigid transformation estimation for FOXEL photogrammetric results certification</a>_, FOXEL Labs, Laboratory of Geodesy, march 2015
