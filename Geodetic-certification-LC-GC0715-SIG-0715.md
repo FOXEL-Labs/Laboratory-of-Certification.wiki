@@ -117,17 +117,17 @@ As a summary, one can conclude that four provided positions are clearly in the e
 </p>
 
 <p align="justify">
-These results are subject to the quality of the geodetic outsourced references such as none connected to the Eyesis4&pi; camera device. Despite the high accuracy provided by the outsourced <i>GPS</i> such measures remain to be considered with some reserve that could lead to an explanation of the relativity of accuracy of the measures announced in connection with the first considered network object.
+These results are subject to the quality of the geodetic outsourced references such as none connected to the Eyesis4&pi; camera device. Despite the high accuracy provided by the outsourced <i>GPS</i> such measures remain to be considered with some reserve that could lead to an explanation of the gap of accuracy of the measures announced in connection with the first considered network object.
 </p>
 
 ## Conclusion
 
 <p align="justify">
-The results of those digitisation campaign in terms of accuracy are satisfying in the way all the positions extracted from the point cloud are reasonably close to the accurate position. There is some statistical deviations to the reference but no major deviation or bias are observed on our results.
+The results of those digitization campaign in terms of accuracy are satisfying in the way all the positions extracted from the points clouds are reasonably close to the required accurate position. There is some statistical deviations to the references but no major deviation or bias are observed on the obtained results.
 </p>
 
 <p align="justify">
-The major source of those statistical deviations are the way objects are interpreted in the points clouds, that is the way their position is defined, and the sampled references for geodetic alignment of the points clouds. Starting with the interpretation of the objects and assuming accurate <i>GPS</i> measures have been performed near the geometric center of the objects, the way we define the position of the network objects in the points clouds is strict but realistic. A way of getting better results would have consisted in taking the shortest distance between the reference and the first point of each selected object.
+The major source of those statistical deviations are the way objects are positioned in the points clouds and the sampled references for geodetic alignment of the points clouds. Starting with the positioning of the objects and assuming accurate <i>GPS</i> measures have been performed near the geometric centre of the objects, the way we define the position of the network objects in the points clouds is strict. A way for getting better results would have been to consider the shortest distance between the reference and the first point of each selected object.
 </p>
 
 <p align="justify">
