@@ -150,11 +150,10 @@ As a conclusion, digitising a trench site using calibrated photogrammetric solut
 
 #### Acknowledgement
 
-<b>Christian Grego</b>, Head Real Estate, SIG
-<b>Jean-Rodolphe Fahrni</b>, Unité Cadastre des réseaux et géomatique, SIG
-<b>Patrice Poirier</b>, Adjoint Unité Cadastre des réseaux et Géomatique, SIG-CRG
+<b>Christian Grego</b> | Head Real Estate, SIG <br />
+<b>Jean-Rodolphe Fahrni</b>, Unité Cadastre des réseaux et géomatique, SIG <br />
+<b>Patrice Poirier</b>, Adjoint Unité Cadastre des réseaux et Géomatique, SIG-CRG <br />
 <b>Jacques Zwicky</b>, Responsable gestion de SIGéo 1, SIG
-
 
 #### Acknowledgement to reviewers
 
