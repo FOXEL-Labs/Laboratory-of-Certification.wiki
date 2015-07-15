@@ -23,7 +23,7 @@ In such context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of diffe
 ## Digitization context
 
 <p align="justify">
-The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of residential buildings were <i>GPS</i> signal acquisition is made difficult, thow providing approximate positions with the <i>GPS</i> receiver fixed on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera device. The following image gives an illustration of the trench site during the second digitization campaign : 
+The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of residential buildings were <i>GPS</i> signal acquisition is made difficult, thow providing approximate positions with the <i>GPS</i> receiver fixed on the <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4&pi;</a> camera device. The following image gives an illustration of the trench site during the second digitization campaign : 
 </p>
 
 <p align="center">
