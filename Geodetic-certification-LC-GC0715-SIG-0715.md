@@ -157,6 +157,8 @@ As a conclusion, digitising a trench site using calibrated photogrammetric solut
 
 #### Acknowledgement to reviewers
 
+<b>Olivier Wasem</b> | CEO, FOXEL
+
 #### References
 
 [1] Office fédéral de topographie, _De nouvelles coordonnées pour la Suisse, Le cadre de référence MN95_, Wabern, 1<sup>ère</sup> édition, novembre 2006
