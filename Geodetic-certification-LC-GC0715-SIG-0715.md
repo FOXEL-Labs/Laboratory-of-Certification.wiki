@@ -131,15 +131,15 @@ The major source of those statistical deviations are the way objects are positio
 </p>
 
 <p align="justify">
-The second major source of error is in the quality of the sampling of the reference point used to perform geodetic alignment of the points clouds on earth. To achieve accurate alignments, a large amount of points have to be considered in order to dilute the errors on the reference and in the sampling of their representation in the points clouds. It follows that considering large amount of points require large points clouds. In our study, the points clouds were reduced to a single street which limits the available number of points for geodetic alignment. This can be simply solved by increasing to data processing capacity in order to produce larger points clouds giving access to a larger amount of reference points.
+The second source of lack of accuracy is due to the quality of the sampling of the reference points used to perform geodetic alignment of the points clouds on earth. To achieve accurate alignments, a large amount of points are likely considered in order to dilute the errors on the reference and in the sampling of their representation in the points clouds. It follows that considering large amount of points require large points clouds. In this study, the points clouds were reduced to a single street which limits the available number of points for geodetic alignment. This can be simply solved by increasing to data processing capacity in order to produce larger points clouds giving access to a larger amount of points of reference.
 </p>
 
 <p align="justify">
-An other way of solving the reference point availability for geodetic alignment would be to have an accurate <i>GPS</i> receiver which would allow to set our own geodetic reference points. Moreover, this would also allow to choose, in a certain way, the location of those reference points, increasing the quality of the alignment results.
+An other way to improve the reference point availability for geodetic alignment is to have an accurate <i>GPS</i> receiver which would allow to set our own geodetic reference points. Moreover, this would also allow to choose, in a certain way, the location of such reference points, increasing the quality of the alignment results.
 </p>
 
 <p align="justify">
-As a conclusion, digitising a trench site using calibrated photogrammetric solutions to capture and rebuild in three dimension the underground pipe network is, to our knowledge, a world premiere and was a great source of learning. Moreover, this study clearly shows that FOXEL is able to provides accurate measures of the environment and in the context of the complicated context of a trench site.
+As a conclusion, digitising a trench site using calibrated photogrammetric solutions to capture and rebuild in three dimension the underground pipe network is, to our knowledge, a world premiere and was a great source of learning. Moreover, this study clearly demonstrates that FOXEL can provide accurate measures and object positioning in the environment irrelevant the complexity of the digitizing context.
 </p>
 
 <p align="right">
