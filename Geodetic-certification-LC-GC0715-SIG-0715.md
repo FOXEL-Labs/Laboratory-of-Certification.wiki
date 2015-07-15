@@ -48,7 +48,7 @@ Four network objects are considered for this certification. Thanks to the <i>SIG
 </p>
 
 <p align="justify">
-Those two first objects were visible during the three digitisation campaigns. The following images gives an view of the third considered network object : 
+Those two first objects were visible during the three digitisation campaigns. The following image gives a view of the third considered network object : 
 </p>
 
 <p align="center"> <br />
@@ -72,7 +72,7 @@ The network objects being wide in size, according to the expected precision of 1
 ## Certification results
 
 <p align="justify">
-As mentioned, the expected precision of the network objects position provided by the points cloud has to be of 10cm at least on earth. The reference positions provided by the <i>SIG</i> are considered to compute the absolute error that are represented on the following plots for each object and each points cloud from which they are visible. Starting with the first network object, the following graphic gives the absolute errors on position according to the reference for the three digitisation campaigns :  
+As mentioned, the required precision of the network objects position provided by the points clouds has to be within the scope 10cm on earth's reference. The reference positions provided by the <i>SIG</i> are considered to compute the absolute error that are represented on the following plots for each object and each points cloud from which they are visible. Starting with the first network object, the following graphic gives the absolute errors on position according to the reference for the three digitisation campaigns :  
 </p>
 
 <p align="center"> <br />
@@ -113,7 +113,11 @@ This last object was not visible during the first campaign. Finally, the followi
 </p>
 
 <p align="justify">
-As a summary, one can conclude that four provided positions are clearly in the expected precision range, two are nearly there and three are out of the expected precision range the worst absolute error being of 16cm that is 6cm away of the expected range.
+As a summary, one can conclude that four provided positions are clearly in the expected precision range, two are nearly there and three are out of the expected precision range the worst absolute error being of 16cm that is 6cm away of range.
+</p>
+
+<p align="justify">
+These results are subject to the quality of the geodetic outsourced references such as none connected to the Eyesis4&pi; camera device. Despite the high accuracy provided by the outsourced <i>GPS</i> such measures remain to be considered with some reserve.
 </p>
 
 ## Conclusion
