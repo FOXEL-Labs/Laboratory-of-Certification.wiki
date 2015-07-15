@@ -13,27 +13,27 @@ Laboratory of Certification
 ## Introduction
 
 <p align="justify">
-This certification takes advantage of the digitization of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of the underground pipe network. This digitisation conducted by FOXEL was performed in the frame of an exploratory project with the <i>SIG</i> in order to demonstrate the ability of FOXEL photogrammetric solutions to provide accurate measures of the trench site and accurate position of specific objects.
+This certification takes advantage of the digitization of a trench site in Geneva city managed by the <a href="http://www.sig-ge.ch/"><i>SIG</i></a> for the replacement of the underground pipe network. This digitization conducted by FOXEL was performed in the frame of an exploratory project with the <i>SIG</i> in order to demonstrate the ability of FOXEL photogrammetric solutions to provide accurate measures of the trench site and accurate position of specific objects.
 </p>
 
 <p align="justify">
-In such context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitisation processes. As a result the <i>GPS</i> measures expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry allows us to perform a certification of the quality of the geodetic alignment [2] of FOXEL photogrammetric  points clouds accuracy. To achieve this certification, four network objects are considered and their position in the points clouds are compared with their accurately measured position provided by the <i>SIG</i>.
+In such context, the <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitization processes. As a result the <i>GPS</i> measures expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry allows us to perform a certification of the quality of the geodetic alignment [2] of FOXEL photogrammetric  points clouds accuracy. To achieve this certification, four network objects are considered and their position in the points clouds are compared with their accurately measured position provided by the <i>SIG</i>.
 </p>
 
 ## Digitization context
 
 <p align="justify">
-The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of residential buildings were <i>GPS</i> signal acquisition is made difficult, thow providing approximate positions with the <i>GPS</i> receiver fixed on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera device. The following image gives an illustration of the trench site during the second digitisation campaign : 
+The trench site is located at the <i>Rue Viollier</i> in Geneva city between two sets of residential buildings were <i>GPS</i> signal acquisition is made difficult, thow providing approximate positions with the <i>GPS</i> receiver fixed on the <a href="http://www3.elphel.com/eyesis-4pi">Eysis4&pi;</a> camera device. The following image gives an illustration of the trench site during the second digitization campaign : 
 </p>
 
 <p align="center">
 <br />
 <img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc0715-sig-0715/images/site-environment.jpg?raw="true" width="512"> <br />
-<i>View of the trench site environment taken during the second digitisation</i> <br /> <br />
+<i>View of the trench site environment taken during the second digitization</i> <br /> <br />
 </p>
 
 <p align="justify">
-The trench was opened part by part providing each time a partial view of the underground pipe network. Moreover, as soon as a portion of the trench is opened, the opposite part is filled back. As a results, three digitisations have been performed to cover the largest view of the underground network.
+The trench was opened part by part providing each time a partial view of the underground pipe network. Moreover, as soon as a portion of the trench is opened, the opposite part is filled back. As a results, three digitizations have been performed to cover the largest view of the underground network.
 </p>
 
 ## Referred objects for certification
@@ -48,7 +48,7 @@ Four network objects are considered for this certification. Thanks to the <i>SIG
 </p>
 
 <p align="justify">
-Those two first objects were visible during the three digitisation campaigns. The following image gives a view of the third considered network object : 
+Those two first objects were visible during the three digitization campaigns. The following image gives a view of the third considered network object : 
 </p>
 
 <p align="center"> <br />
@@ -57,7 +57,7 @@ Those two first objects were visible during the three digitisation campaigns. Th
 </p>
 
 <p align="justify">
-This third network object was visible from the second and third digitisation campaigns. Finally, the following image gives a view of the last considered network object only visible during the last digitisation campaign : 
+This third network object was visible from the second and third digitization campaigns. Finally, the following image gives a view of the last considered network object only visible during the last digitization campaign : 
 </p>
 
 <p align="center"> <br />
@@ -72,7 +72,7 @@ The network objects being wide in size, according to the expected precision of 1
 ## Certification results
 
 <p align="justify">
-As mentioned, the required precision of the network objects position provided by the points clouds has to be within the scope 10cm on earth's reference. The reference positions provided by the <i>SIG</i> are considered to compute the absolute error that are represented on the following plots for each object and each points cloud from which they are visible. Starting with the first network object, the following graphic gives the absolute errors on position according to the reference for the three digitisation campaigns :  
+As mentioned, the required precision of the network objects position provided by the points clouds has to be within the scope 10cm on earth's reference. The reference positions provided by the <i>SIG</i> are considered to compute the absolute error that are represented on the following plots for each object and each points cloud from which they are visible. Starting with the first network object, the following graphic gives the absolute errors on position according to the reference for the three digitization campaigns :  
 </p>
 
 <p align="center"> <br />
@@ -83,7 +83,7 @@ As mentioned, the required precision of the network objects position provided by
 </p>
 
 <p align="justify">
-The blue circle on each plot gives the position tolerance according the the considered reference. The red circle doubles the tolerance around the reference point. The blue and red lines draw the projection on the axis of the tolerance according to the reference for 10cm and 20cm accuracy values, respectively. The following plots give the absolute errors on position for the second network object seen in the three digitisation campaigns : 
+The blue circle on each plot gives the position tolerance according the the considered reference. The red circle doubles the tolerance around the reference point. The blue and red lines draw the projection on the axis of the tolerance according to the reference for 10cm and 20cm accuracy values, respectively. The following plots give the absolute errors on position for the second network object seen in the three digitization campaigns : 
 </p>
 
 <p align="center"> <br />
@@ -94,7 +94,7 @@ The blue circle on each plot gives the position tolerance according the the cons
 </p>
 
 <p align="justify">
-Considering the third network object, the following two graphics give the absolute error on position according to the reference for the second and the third digitisation campaigns : 
+Considering the third network object, the following two graphics give the absolute error on position according to the reference for the second and the third digitization campaigns : 
 </p>
 
 <p align="center"> <br />
@@ -104,7 +104,7 @@ Considering the third network object, the following two graphics give the absolu
 </p>
 
 <p align="justify">
-This last object was not visible during the first campaign. Finally, the following graphic gives the absolute error on position of the fourth selected network object, only visible during the third digitisation : 
+This last object was not visible during the first campaign. Finally, the following graphic gives the absolute error on position of the fourth selected network object, only visible during the third digitization : 
 </p>
 
 <p align="center"> <br />
