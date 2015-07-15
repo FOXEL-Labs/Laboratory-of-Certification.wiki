@@ -117,7 +117,7 @@ As a summary, one can conclude that four provided positions are clearly in the e
 </p>
 
 <p align="justify">
-These results are subject to the quality of the geodetic outsourced references such as none connected to the Eyesis4&pi; camera device. Despite the high accuracy provided by the outsourced <i>GPS</i> such measures remain to be considered with some reserve.
+These results are subject to the quality of the geodetic outsourced references such as none connected to the Eyesis4&pi; camera device. Despite the high accuracy provided by the outsourced <i>GPS</i> such measures remain to be considered with some reserve that could lead to an explanation of the relativity of accuracy of the measures announced in connection with the first considered network object.
 </p>
 
 ## Conclusion
