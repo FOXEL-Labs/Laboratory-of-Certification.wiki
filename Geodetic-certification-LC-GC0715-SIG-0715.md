@@ -143,8 +143,8 @@ As a conclusion, digitising a trench site using calibrated photogrammetric solut
 </p>
 
 <p align="right">
-<i><b>FOXEL Laboratories</b></i> <br />
-<i>Research Letter</i> <br />
+<i><b>FOXEL Labs Research Center</b></i> <br />
+<i>Laboratory of Certification</i> <br />
 <i>Not published</i>
 </p>
 
