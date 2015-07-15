@@ -5,7 +5,7 @@
 <br />
 
 <b>N. Hamel</b> <br />
-Research Center Deputy Director <br />
+Deputy Director, FOXEL Labs Research Center <br />
 Laboratory of Certification
 
 <br />
