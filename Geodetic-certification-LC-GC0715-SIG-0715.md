@@ -131,7 +131,7 @@ The major source of those statistical deviations are the way objects are positio
 </p>
 
 <p align="justify">
-The second source of lack of accuracy is due to the quality of the sampling of the reference points used to perform geodetic alignment of the points clouds on Earth. To achieve accurate alignments, a large amount of points are likely considered in order to dilute the errors on the reference and in the sampling of their representation in the point clouds. It follows that considering large amount of points requires large point clouds. In this study, the point clouds were reduced to a single street which limits the available number of points for geodetic alignment. This can be simply solved by increasing the data processing capacity in order to produce larger point clouds giving access to a larger amount of points of reference.
+The second source of lack of accuracy is due to the quality of the sampling of the reference points used to perform geodetic alignment of the point clouds on Earth. To achieve accurate alignments, a large amount of points are likely considered in order to dilute the errors on the reference and in the sampling of their representation in the point clouds. It follows that considering large amount of points requires large point clouds. In this study, the point clouds were reduced to a single street which limits the available number of points for geodetic alignment. This can be simply solved by increasing the data processing capacity in order to produce larger point clouds giving access to a larger amount of points of reference.
 </p>
 
 <p align="justify">
