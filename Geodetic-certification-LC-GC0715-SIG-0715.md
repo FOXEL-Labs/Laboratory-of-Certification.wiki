@@ -157,7 +157,6 @@ As a conclusion, digitizing a trench site using calibrated photogrammetric solut
 
 #### Acknowledgement to reviewers
 
-<b>Olivier Wasem</b> | CEO, FOXEL
 <b>Alexandre Kraft</b> | CIO, FOXEL
 
 #### References
