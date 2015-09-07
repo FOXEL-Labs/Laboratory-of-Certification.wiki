@@ -150,7 +150,7 @@ As a conclusion, digitizing a trench site using calibrated photogrammetric solut
 
 #### Acknowledgement to reviewers
 
-<b>Jean-Rodolphe Fahrni</b> | Responsable Unité Cadastre des réseaux et géomatique, SIG <br />
+<b>Jean-Rodolphe Fahrni</b> | Responsable Unité Cadastre des réseaux et Géomatique, SIG <br />
 <b>Patrice Poirier</b> | Adjoint Unité Cadastre des réseaux et Géomatique, SIG-CRG <br />
 <b>Alexandre Kraft</b> | CIO, FOXEL
 
