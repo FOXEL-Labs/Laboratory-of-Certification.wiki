@@ -58,7 +58,7 @@ This section gives access to the links to the laboratory of geodesy publications
 
 ### Laboratory letters
 
-* [[N. Hamel, Geodetic certification LC-GC0715/SIG0715 (Research Letters, September 2015)|Geodetic certification LC-GC0715/SIG0715]]
+* [[N. Hamel, Geodetic certification LC-GC0715/SIG0715 (FOXEL Labs Letters, September 2015)|Geodetic certification LC GC0715 SIG 0715]]
 
 ### Laboratory publications
 
