@@ -1,5 +1,3 @@
-    This research letter is currently in edition. Wait the official publication
-
 #### Geodetic certification LC-GC0715/SIG
 
 <br />
@@ -145,7 +143,7 @@ As a conclusion, digitizing a trench site using calibrated photogrammetric solut
 <p align="right">
 <i><b>FOXEL Labs Research Center</b></i> <br />
 <i>Laboratory of Certification</i> <br />
-<i>Not published</i>
+<i>September 7, 2015</i>
 </p>
 
 #### Acknowledgement to reviewers
