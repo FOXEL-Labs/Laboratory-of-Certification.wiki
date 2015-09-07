@@ -23,7 +23,7 @@ In such context, <i>SIG</i> proceed to accurate position measures of different n
 ## Digitization context
 
 <p align="justify">
-The trench site is located at the <i>Rue Viollier</i> in Geneva City between two sets of residential buildings were <i>GPS</i> signal acquisition is made difficult, thow providing approximate positions with the <i>GPS</i> receiver embedded on the <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4&pi;</a> camera device. The following picture gives an illustration of the trench site during the second digitization campaign : 
+The trench site is located at the <i>Rue Viollier</i> in Geneva City between two sets of residential buildings were <i>GPS</i> signal acquisition is made difficult, then providing approximate positions with the <i>GPS</i> receiver embedded on the <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4&pi;</a> camera device. The following picture gives an illustration of the trench site during the second digitization campaign : 
 </p>
 
 <p align="center">
@@ -33,13 +33,13 @@ The trench site is located at the <i>Rue Viollier</i> in Geneva City between two
 </p>
 
 <p align="justify">
-The trench was opened part by part providing each time a partial view of the underground pipe network. Moreover, as soon as a portion of the trench is opened, the opposite part is filled back. As a results, three digitizations have been performed to cover the largest view of the underground network.
+The trench was opened part by part providing each time a partial view of the underground pipe network. Moreover, as soon as a new portion of the trench was opened, the previous part was filled back. As a results, three digitizations have been performed to cover the largest view of the underground network.
 </p>
 
 ## Referred objects for certification
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to <i>SIG</i>, the <i>MN95</i> [1] coordinates of those network objects are precisely known through TST devices. Those objects accurate positions are then considered as the reference from which absolute errors are derived. The following picture gives a view of the first and second selected network objects : 
+Four network objects are considered for this certification. Thanks to <i>SIG</i>, the <i>MN95</i> [1] coordinates of those network objects are precisely known using TST devices. Those objects accurate positions are then considered as the reference from which absolute errors are derived. The following picture gives a view of the first and second selected network objects : 
 </p>
 
 <p align="center"> <br />
@@ -123,11 +123,11 @@ These results are subject to the quality of the geodetic outsourced references s
 ## Conclusion
 
 <p align="justify">
-The results of those digitization campaign in terms of accuracy are satisfying as the positions extracted from the point clouds are reasonably close to the required accurate position. There is some statistical deviations to the references but no major deviation or bias are observed on the obtained results.
+The results of those digitization campaigns in terms of accuracy are satisfying as the positions extracted from the point clouds are reasonably close to the required accurate position. There is some statistical deviations to the references but no major deviation or bias are observed on the obtained results.
 </p>
 
 <p align="justify">
-The major source of those statistical deviations are the way objects are positioned in the point clouds and the sampled references for geodetic alignment of the point clouds. Starting with the positioning of the objects and assuming accurate position measures have been performed near the geometric centre of the objects, the way we define the position of the network objects in the point clouds is strict. A way for getting better results would have been to consider the shortest distance between the reference position and the first point of each selected object in the point clouds.
+The major source of those statistical deviations are the way objects are positioned in the point clouds and the sampled references for geodetic alignment of the point clouds. Starting with the positioning of the objects and assuming accurate position measures have been performed near the geometric center of the objects, the way we define the position of the network objects in the point clouds is strict. A way for getting better results would have been to consider the shortest distance between the reference position and the first point of each selected object in the point clouds.
 </p>
 
 <p align="justify">
