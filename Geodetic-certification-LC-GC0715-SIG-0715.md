@@ -157,7 +157,7 @@ As a conclusion, digitizing a trench site using calibrated photogrammetric solut
 #### Acknowledgement
 
 <b>Christian Grego</b> | Head Real Estate, SIG <br />
-<b>Jacques Zwicky</b> | Responsable gestion de SIGéo 1, SIG
+<b>Jacques Zwicky</b> | Responsable Gestion de SIGéo 1, SIG
 
 #### References
 
