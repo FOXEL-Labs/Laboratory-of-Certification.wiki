@@ -17,7 +17,7 @@ This certification takes advantage of the digitization of a trench site in Genev
 </p>
 
 <p align="justify">
-In such context, <i>SIG</i> proceed to accurate <i>GPS</i> measures of different network objects that have been captured during the digitization processes. As a result the <i>GPS</i> measures expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry allows us to perform a certification of the quality of the geodetic alignment [2] of FOXEL photogrammetric  point clouds accuracy. To achieve this certification, four network objects are considered and their position in the point clouds are compared with their accurately measured positions provided by <i>SIG</i>.
+In such context, <i>SIG</i> proceed to accurate position measures of different network objects that have been captured during the digitization processes using TST. As a result the measures expressed in the Swiss Reference System <i>CH1903+</i> that are <i>MN95</i> [1] for planimetry and <i>NF02</i> for altimetry allows us to perform a certification of the quality of the geodetic alignment [2] of FOXEL photogrammetric  point clouds accuracy. To achieve this certification, four network objects are considered and their position in the point clouds are compared with their accurately measured positions provided by <i>SIG</i>.
 </p>
 
 ## Digitization context
@@ -39,7 +39,7 @@ The trench was opened part by part providing each time a partial view of the und
 ## Referred objects for certification
 
 <p align="justify">
-Four network objects are considered for this certification. Thanks to <i>SIG</i>, the <i>MN95</i> [1] coordinates of those network objects are precisely known using an accurate <i>GPS</i> receiver. Those objects accurate positions are then considered as the reference from which absolute errors are derived. The following picture gives a view of the first and second selected network objects : 
+Four network objects are considered for this certification. Thanks to <i>SIG</i>, the <i>MN95</i> [1] coordinates of those network objects are precisely known through TST devices. Those objects accurate positions are then considered as the reference from which absolute errors are derived. The following picture gives a view of the first and second selected network objects : 
 </p>
 
 <p align="center"> <br />
@@ -66,7 +66,7 @@ This third network object was visible from the second and third digitization cam
 </p>
 
 <p align="justify">
-The network objects being wide in size, according to the expected precision of 10cm on Earth for their planimetric position, a strategy is considered to define the coordinates of the position of the objects in the point clouds that fit as much as possible the ideal concept of an object central point. To achieve this, objects are cropped in the point clouds using an orthographic projection from above in order to get their contour. On this basis, a central point is deduced from the extracted contour. This central point is then considered as the position of the object in the point clouds and is compared to the reference to compute the absolute errors.
+The network objects being large in size and taking into account the expected precision of 10cm on Earth for their planimetric position, a strategy is considered to define the coordinates of the position of the objects in the point clouds that fit as much as possible the ideal concept of an object position. To achieve this, objects are cropped in the point clouds using an orthographic projection from above in order to get their contour. On this basis, a central point is deduced from the extracted contour. This central point is then considered as the position of the object in the point clouds and is compared to the reference to compute the absolute errors.
 </p>
 
 ## Certification results
@@ -117,7 +117,7 @@ As a summary, one can conclude that four provided positions are clearly in the e
 </p>
 
 <p align="justify">
-These results are subject to the quality of the geodetic outsourced references such as none connected to the Eyesis4&pi; camera device. Despite the high accuracy provided by the outsourced <i>GPS</i> such measures remain to be considered with some reserve that could lead to an explanation of the gap of accuracy of the measures announced in connection with the first considered network object.
+These results are subject to the quality of the geodetic outsourced references such as none connected to the Eyesis4&pi; camera device. Despite the high accuracy provided by the outsourced reference positions such measures remain to be considered with some reserve that could lead to an explanation of the gap of accuracy of the measures announced in connection with the first considered network object.
 </p>
 
 ## Conclusion
@@ -127,7 +127,7 @@ The results of those digitization campaign in terms of accuracy are satisfying a
 </p>
 
 <p align="justify">
-The major source of those statistical deviations are the way objects are positioned in the point clouds and the sampled references for geodetic alignment of the point clouds. Starting with the positioning of the objects and assuming accurate <i>GPS</i> measures have been performed near the geometric centre of the objects, the way we define the position of the network objects in the point clouds is strict. A way for getting better results would have been to consider the shortest distance between the reference and the first point of each selected object.
+The major source of those statistical deviations are the way objects are positioned in the point clouds and the sampled references for geodetic alignment of the point clouds. Starting with the positioning of the objects and assuming accurate position measures have been performed near the geometric centre of the objects, the way we define the position of the network objects in the point clouds is strict. A way for getting better results would have been to consider the shortest distance between the reference position and the first point of each selected object in the point clouds.
 </p>
 
 <p align="justify">
@@ -151,12 +151,12 @@ As a conclusion, digitizing a trench site using calibrated photogrammetric solut
 #### Acknowledgement
 
 <b>Christian Grego</b> | Head Real Estate, SIG <br />
-<b>Jean-Rodolphe Fahrni</b> | Unité Cadastre des réseaux et géomatique, SIG <br />
-<b>Patrice Poirier</b> | Adjoint Unité Cadastre des réseaux et Géomatique, SIG-CRG <br />
 <b>Jacques Zwicky</b> | Responsable gestion de SIGéo 1, SIG
 
 #### Acknowledgement to reviewers
 
+<b>Jean-Rodolphe Fahrni</b> | Responsable Unité Cadastre des réseaux et géomatique, SIG <br />
+<b>Patrice Poirier</b> | Adjoint Unité Cadastre des réseaux et Géomatique, SIG-CRG <br />
 <b>Alexandre Kraft</b> | CIO, FOXEL
 
 #### References
